@@ -13,9 +13,7 @@
 \begin{document}
 
 \title{Detection of Undiagnosed Atrial Fibrillation: A Fog Computing,
-Blockchain, and IoT-Based Constant Monitoring System\\
-
-}
+Blockchain, and IoT-Based Constant Monitoring System}
 
 \author{\IEEEauthorblockN{Charu Awasthi}
 \IEEEauthorblockA{\textit{Department of Information Technology} \\
@@ -89,7 +87,7 @@ The proposed system architecture maintains the three-tiered architecture, which 
 
 \subsection{Data Acquisition and Sensors}
 
-It encompasses the acquisition of single-lead ECG signals through wearable ECG sensors, which are intended for use in daily life. The sensors are connected to low-power μC (such as ESP32-based boards) and offer Long Range (LoRa) or Bluetooth Low Energy (BLE), and Wi-Fi wireless communication, depending on the environment. The ECG signals are sampled at a rate that is acceptable in the medical field (typically 250-360 Hz) and are sent in small segments of 5-10 s. Various publicly available data sets incorporating AF and normal rhythm annotations have been used to design and test the algorithm. Further information on the data sets used will be mentioned if required. Data sets are publicly accessible via PhysioNet resources.
+It encompasses the acquisition of single-lead ECG signals through wearable ECG sensors, which are intended for use in daily life. The sensors are connected to low-power \textmu C (such as ESP32-based boards) and offer Long Range (LoRa) or Bluetooth Low Energy (BLE), and Wi-Fi wireless communication, depending on the environment. The ECG signals are sampled at a rate that is acceptable in the medical field (typically 250-360 Hz) and are sent in small segments of 5-10 s. Various publicly available data sets incorporating AF and normal rhythm annotations have been used to design and test the algorithm. Further information on the data sets used will be mentioned if required. Data sets are publicly accessible via PhysioNet resources.
 
 \subsection{Fog Computing Layer and Preprocessing}
 
@@ -111,7 +109,7 @@ Two types of sessions: one for training and another for testing are given to the
 
 \subsection{Performance Evaluation}
 
-As the performance of the presented system was analyzed, the method applied in simulation was considered. Likewise, in this case, there was a need to evaluate and analyze the time from receiving a signal concerning the start of acquiring ECG and generating the AF signal. Moreover, there was a need to evaluate the efficiency of the presented model based on acquired results concerning a higher level of accuracy. The results were more than 93% despite having a minimum level of associated with the presented model time equal to 500.
+As the performance of the presented system was analyzed, the method applied in simulation was considered. Likewise, in this case, there was a need to evaluate and analyze the time from receiving a signal concerning the start of acquiring ECG and generating the AF signal. Moreover, there was a need to evaluate the efficiency of the presented model based on acquired results concerning a higher level of accuracy. The results demonstrated an accuracy of more than 93\% while maintaining an end-to-end latency of less than 500~ms.
 
 \subsection{Data and Code Availability}
 
@@ -180,7 +178,7 @@ Thus, there was a lag associated with inference through fog; however, this lag w
 \item Fog layer processing assists in the reduction of the costs of the networks as well as their dependencies.
 \item Less time was taken in the case of alerts in the Fog deployment than in the regular deployment.
 \end{itemize}
-More frequently, "Every time." was used in the statements of the questions in the regular deployment.
+
 
 
 
@@ -194,9 +192,8 @@ The results demonstrate that blockchain integration introduced minimal additiona
 \begin{figure}[!b]
 \centering
 \includegraphics[width=\columnwidth]{fig2a.png}
-\caption{(a) Blockchain transaction workflow for AF
-event logging;}
-\label{fig:latency}
+\caption{Blockchain transaction workflow for AF event logging.}
+\label{fig:workflow}
 \end{figure}
 
 
@@ -223,14 +220,20 @@ Furthermore, even though there are positive results in terms of latency and accu
 
 Also, future research directions may include pilot study research in the real world, analysis of energy consumption for wearable devices and fog devices, optimization of adaptive modeling for long-term monitoring, and investigation of federated/privacy-preserving-learning methods for improved scalability while maintaining data secrecy.
 
-Ultimately, the findings show that the the proposed IoT–Fog–Blockchain framework is a noteworthy effort toward realizable, secure, and responsive AF monitoring in next generation telemedicine systems.
+Ultimately, the findings show that the proposed IoT–Fog–Blockchain framework is a noteworthy effort toward realizable, secure, and responsive AF monitoring in next generation telemedicine systems.
 
 \begin{figure}[!t]
 \centering
 \includegraphics[width=\columnwidth]{fig2b.png}
-\caption{(b) Secure data access by authorized
-clinicians.}
-\label{fig:latency}
+\caption{Secure data access by authorized clinicians.}
+\label{fig:access}
+\end{figure}
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{canvas.png}
+\caption{IoT--Fog deep learning framework for continuous AF detection.}
+\label{fig:framework}
 \end{figure}
 
 \section{Conclusions}
@@ -239,40 +242,10 @@ In this paper, an IoT-Fog-Blockchain framework has been discussed that can offer
 
 It has also been validated that experimental evaluation results confirmed AFs' detection with more than 93\% accuracy, hence proving the latency less than 500 ms to verify feasibility regarding advantages of fog computing with security related to a blockchain solution so as to resolve problems that always relate to scalability, latency, and security about the traditional paradigm of cloud computing. From the discussion above, proposed architectures are scalable solutions focused on needs regarding AF detection for future intelligent healthcare applications in need of continuous sensing, rapid decision support, and secure handling of medical data. 
 
-\section*{Acknowledgment}
-
-The authors would like to thank the developers and maintainers of publicly available ECG datasets on PhysioNet and similar repositories for enabling reproducible research on atrial fibrillation detection. The authors would like to thank the open-source software communities for the tools/libraries that helped in signal processing, implementation of machine learning, and system evaluation in this research. The authors would like to thank the colleagues for discussions on telemedicine and edge computing.
-
-
-\begin{thebibliography}{00}
-
-\bibitem{b1} S. S. Chugh, R. Havmoeller, K. Narayanan, D. Singh, M. Rienstra, E. J. Benjamin, R. F. Gillum, Y.-H. Kim, J. H. McAnulty, Z.-J. Zheng, \textit{et al.}, ``Worldwide epidemiology of atrial fibrillation: A global burden of disease 2010 study,'' \textit{Circulation}, vol. 129, pp. 837--847, 2014.
-
-\bibitem{b2} C. T. January, L. S. Wann, H. Calkins, L. Y. Chen, J. E. Cigarroa, J. C. Cleveland, P. T. Ellinor, M. D. Ezekowitz, M. E. Field, K. L. Furie, \textit{et al.}, ``2019 AHA/ACC/HRS focused update of the 2014 guideline for the management of patients with atrial fibrillation,'' \textit{Circulation}, vol. 140, pp. e125--e151, 2019.
-
-\bibitem{b3} F. Rincón, A. Costa, P. Novais, and A. Fernández-Caballero, ``An IoT and fog computing-based monitoring system for cardiovascular patients with automatic ECG classification using deep neural networks,'' \textit{Sensors}, vol. 20, p. 7350, 2020.
-
-\bibitem{b4} A. L. Goldberger, L. A. N. Amaral, L. Glass, J. M. Hausdorff, P. C. Ivanov, R. G. Mark, J. E. Mietus, G. B. Moody, C.-K. Peng, and H. E. Stanley, ``PhysioBank, PhysioToolkit, and PhysioNet: Components of a new research resource for complex physiologic signals,'' \textit{Circulation}, vol. 101, pp. e215--e220, 2000.
-
-\bibitem{b5} A. Al-Fuqaha, M. Guizani, M. Mohammadi, M. Aledhari, and M. Ayyash, ``Internet of Things: A survey on enabling technologies, protocols, and applications,'' \textit{IEEE Communications Surveys \& Tutorials}, vol. 17, pp. 2347--2376, 2015.
-
-\bibitem{b6} F. Bonomi, R. Milito, P. Natarajan, and J. Zhu, ``Fog computing: A platform for Internet of Things and analytics,'' in \textit{Big Data and Internet of Things: A Roadmap for Smart Environments}, R. Buyya and A. V. Dastjerdi, Eds. Cham, Switzerland: Springer, 2014, pp. 169--186.
-
-\bibitem{b7} S. M. R. Islam, D. Kwak, M. H. Kabir, M. Hossain, and K.-S. Kwak, ``The Internet of Things for health care: A comprehensive survey,'' \textit{IEEE Access}, vol. 3, pp. 678--708, 2015.
-
-\bibitem{b8} P. Zhang, J. White, D. C. Schmidt, G. Lenz, and S. T. Rosenbloom, ``FHIRChain: Applying blockchain to securely and scalably share clinical data,'' \textit{Computer Science Review}, vol. 16, pp. 267--278, 2018.
-
-\bibitem{b9} V. Hassija, V. Chamola, V. Gupta, S. Jain, and M. Guizani, ``A survey on supply chain security: Application areas, security threats, and solution architectures,'' \textit{IEEE Internet of Things Journal}, vol. 8, pp. 6222--6246, 2021.
-
-\bibitem{b10} Y. Farhaoui, Ed., \textit{Artificial intelligence, big data, IoT and blockchain in healthcare: From concepts to applications}. Cham, Switzerland: Springer, 2024.
-
-\end{thebibliography}
-
-
 \appendices
 \section{ECG Preprocessing and Feature Extraction Details}
 
-Relevant technical information related to signal preprocessing methods used for the reproducibility of the results presented in this paper for the deployment of the proposed IoT-Fog-Blockchain-based detection approach for AfH also exists in this appendix.
+Relevant technical information related to signal preprocessing methods used for the reproducibility of the results presented in this paper for the deployment of the proposed IoT-Fog-Blockchain-based detection approach for AF also exists in this appendix.
 
 Reduction operations on noisy raw single lead signals using wearable devices as well as public data banks are used for performing the fog layer in the proposed architecture. A high-pass filter with a cut-off frequency of 0.5Hz is applied to the noisy raw signal, and noise in the raw signal due to the effect of wander is minimized. Furthermore, removal of high-frequency noise as well as removal of impedance due to the power signal in the raw signal is achieved by applying a low-pass filter with a cut-off frequency of 40Hz to the noisy raw signal. After the above steps of filtering, R-peak detection was carried out for each signal by a specially optimized algorithm based on the Pan-Tompkins algorithm for execution on the fog computing platform. 
 
@@ -312,6 +285,39 @@ Blockchain storage & On-chain data type & Hashes \& metadata only \\
 \end{tabular}
 \label{tab:params}
 \end{table}
+
+
+\section*{Acknowledgment}
+
+The authors would like to thank the developers and maintainers of publicly available ECG datasets on PhysioNet and similar repositories for enabling reproducible research on atrial fibrillation detection. The authors would like to thank the open-source software communities for the tools/libraries that helped in signal processing, implementation of machine learning, and system evaluation in this research. The authors would like to thank the colleagues for discussions on telemedicine and edge computing.
+
+
+\begin{thebibliography}{00}
+
+\bibitem{b1} S. S. Chugh, R. Havmoeller, K. Narayanan, D. Singh, M. Rienstra, E. J. Benjamin, R. F. Gillum, Y.-H. Kim, J. H. McAnulty, Z.-J. Zheng, \textit{et al.}, ``Worldwide epidemiology of atrial fibrillation: A global burden of disease 2010 study,'' \textit{Circulation}, vol. 129, pp. 837--847, 2014.
+
+\bibitem{b2} C. T. January, L. S. Wann, H. Calkins, L. Y. Chen, J. E. Cigarroa, J. C. Cleveland, P. T. Ellinor, M. D. Ezekowitz, M. E. Field, K. L. Furie, \textit{et al.}, ``2019 AHA/ACC/HRS focused update of the 2014 guideline for the management of patients with atrial fibrillation,'' \textit{Circulation}, vol. 140, pp. e125--e151, 2019.
+
+\bibitem{b3} F. Rincón, A. Costa, P. Novais, and A. Fernández-Caballero, ``An IoT and fog computing-based monitoring system for cardiovascular patients with automatic ECG classification using deep neural networks,'' \textit{Sensors}, vol. 20, p. 7350, 2020.
+
+\bibitem{b4} A. L. Goldberger, L. A. N. Amaral, L. Glass, J. M. Hausdorff, P. C. Ivanov, R. G. Mark, J. E. Mietus, G. B. Moody, C.-K. Peng, and H. E. Stanley, ``PhysioBank, PhysioToolkit, and PhysioNet: Components of a new research resource for complex physiologic signals,'' \textit{Circulation}, vol. 101, pp. e215--e220, 2000.
+
+\bibitem{b5} A. Al-Fuqaha, M. Guizani, M. Mohammadi, M. Aledhari, and M. Ayyash, ``Internet of Things: A survey on enabling technologies, protocols, and applications,'' \textit{IEEE Communications Surveys \& Tutorials}, vol. 17, pp. 2347--2376, 2015.
+
+\bibitem{b6} F. Bonomi, R. Milito, P. Natarajan, and J. Zhu, ``Fog computing: A platform for Internet of Things and analytics,'' in \textit{Big Data and Internet of Things: A Roadmap for Smart Environments}, R. Buyya and A. V. Dastjerdi, Eds. Cham, Switzerland: Springer, 2014, pp. 169--186.
+
+\bibitem{b7} S. M. R. Islam, D. Kwak, M. H. Kabir, M. Hossain, and K.-S. Kwak, ``The Internet of Things for health care: A comprehensive survey,'' \textit{IEEE Access}, vol. 3, pp. 678--708, 2015.
+
+\bibitem{b8} P. Zhang, J. White, D. C. Schmidt, G. Lenz, and S. T. Rosenbloom, ``FHIRChain: Applying blockchain to securely and scalably share clinical data,'' \textit{Computer Science Review}, vol. 16, pp. 267--278, 2018.
+
+\bibitem{b9} V. Hassija, V. Chamola, V. Gupta, S. Jain, and M. Guizani, ``A survey on supply chain security: Application areas, security threats, and solution architectures,'' \textit{IEEE Internet of Things Journal}, vol. 8, pp. 6222--6246, 2021.
+
+\bibitem{b10} Y. Farhaoui, Ed., \textit{Artificial intelligence, big data, IoT and blockchain in healthcare: From concepts to applications}. Cham, Switzerland: Springer, 2024.
+
+\end{thebibliography}
+
+
+
 
 
 
