@@ -64,15 +64,15 @@ Atrial fibrillation, wearable sensors, Internet of Things (IoT), Fog computing, 
 \end{IEEEkeywords}
 
 \section{Introduction}
-CARDIOVASCULAR diseases (CVD) have remained at the core for international morbidity and mortality statistics; one of the major cardiovascular complications is cardiac arrhythmias. Among all these arrhythmias, Atrial Fibrillation is one of the most common sustained arrhythmias and is causally linked to ischemic strokes, heart failure, dementia, and death. Thus, early detection and identification of Atrial Fibrillation is a very important factor for proper and effective clinical management and subsequent management protocols for efficient clinical management. Atrial Fibrillation is a very asymptomatic and paroxysmal condition; detection is very difficult through various short-recorded ECGs, including 12-lead ECG and 24- to 48-h Holter monitoring.
+CARDIOVASCULAR diseases (CVD) have remained at the core for international morbidity and mortality statistics; one of the major cardiovascular complications is cardiac arrhythmias. Among all these arrhythmias, Atrial Fibrillation is one of the most common sustained arrhythmias~\cite{b1} and is causally linked to ischemic strokes, heart failure, dementia, and death~\cite{b2}. Thus, early detection and identification of Atrial Fibrillation~\cite{b18} is a very important factor for proper and effective clinical management and subsequent management protocols for efficient clinical management. Atrial Fibrillation is a very asymptomatic and paroxysmal condition; detection is very difficult through various short-recorded ECGs, including 12-lead ECG and 24- to 48-h Holter monitoring~\cite{b11}.
 
-The advancement in wearable sensor technology and IoT has made possible a continuous and non-intrusive process of ECG monitoring in a daily life setting. The advancement in the two areas has made possible a speedy development of telecardiology services for the elderly or chronic patients who have limited access to healthcare services.
+The advancement in wearable sensor technology and IoT has made possible a continuous and non-intrusive process of ECG monitoring in a daily life setting~\cite{b12}. The advancement in the two areas has made possible a speedy development of telecardiology services for the elderly or chronic patients who have limited access to healthcare services~\cite{b7}.
 
-However, the transmission of a large amount of physiological information to the centralized cloud server may cause latency and a heavy workload of the cloud server, which may affect the promptness and reliability of the response. These issues are addressed by the introduction of the new computing concepts called fog computing and edge computing.
+However, the transmission of a large amount of physiological information to the centralized cloud server may cause latency and a heavy workload of the cloud server, which may affect the promptness and reliability of the response. These issues are addressed by the introduction of the new computing concepts called fog computing and edge computing~\cite{b6,b13}.
 
-Moreover, the application of various machine learning and deep learning techniques was also mentioned with impressive outcomes by the researchers in the context of AF detection using ECG signals, compared to the conventional techniques.
+Moreover, the application of various machine learning and deep learning techniques was also mentioned with impressive outcomes by the researchers in the context of AF detection using ECG signals~\cite{b3,b14}, compared to the conventional techniques.
 
-However, there are much larger concerns related to the offline implementations, energy consumption, and usage of the cloud computing model. Furthermore, due to the rise in the information sharing process within the healthcare sector, there are much larger data security concerns to be addressed. The blockchain technology is thought to meet the required data integrity and data access control needs within the health monitoring sector, while there are various active research works related to the integration of the blockchain technology as a real-time health monitoring system.
+However, there are much larger concerns related to the offline implementations, energy consumption, and usage of the cloud computing model. Furthermore, due to the rise in the information sharing process within the healthcare sector, there are much larger data security concerns to be addressed. The blockchain technology is thought to meet the required data integrity and data access control needs within the health monitoring sector~\cite{b8,b9}, while there are various active research works related to the integration of the blockchain technology as a real-time health monitoring system.
 
 Objectives: These problems will be provided to be solved by developing an IoT-Fog-Blockchain framework for the continuous monitoring and detection of Atrial Fibrillation.
 
@@ -87,7 +87,7 @@ The proposed system architecture maintains the three-tiered architecture, which 
 
 \subsection{Data Acquisition and Sensors}
 
-It encompasses the acquisition of single-lead ECG signals through wearable ECG sensors, which are intended for use in daily life. The sensors are connected to low-power \textmu C (such as ESP32-based boards) and offer Long Range (LoRa) or Bluetooth Low Energy (BLE), and Wi-Fi wireless communication, depending on the environment. The ECG signals are sampled at a rate that is acceptable in the medical field (typically 250-360 Hz) and are sent in small segments of 5-10 s. Various publicly available data sets incorporating AF and normal rhythm annotations have been used to design and test the algorithm. Further information on the data sets used will be mentioned if required. Data sets are publicly accessible via PhysioNet resources.
+It encompasses the acquisition of single-lead ECG signals through wearable ECG sensors, which are intended for use in daily life. The sensors are connected to low-power \textmu C (such as ESP32-based boards) and offer Long Range (LoRa) or Bluetooth Low Energy (BLE), and Wi-Fi wireless communication, depending on the environment~\cite{b5}. The ECG signals are sampled at a rate that is acceptable in the medical field (typically 250-360 Hz) and are sent in small segments of 5-10 s. Various publicly available data sets incorporating AF and normal rhythm annotations have been used to design and test the algorithm. Further information on the data sets used will be mentioned if required. Data sets are publicly accessible via PhysioNet resources~\cite{b4}.
 
 \subsection{Fog Computing Layer and Preprocessing}
 
@@ -97,15 +97,15 @@ It encompasses the acquisition of single-lead ECG signals through wearable ECG s
 
 In their study, they examined the applicability of the framework for two variants of the models used in machine learning
 
-(i) Convolution Neural Networks for End-To-End Waveform
+(i) Convolution Neural Networks for End-To-End Waveform~\cite{b3}
 
-(ii) Random Forest Classifier applied in feature-based detection of Atrial Fibrillation/Arrhythmia - Time Domain and Rhythm Variability Features
+(ii) Random Forest Classifier~\cite{b15} applied in feature-based detection of Atrial Fibrillation/Arrhythmia - Time Domain and Rhythm Variability Features
 
 Two types of sessions: one for training and another for testing are given to the ECG dataset for machine learning models. Factors considered are the efficacy of the models and the overall latency with regards to the evaluation. The models are performed in the fog layer to generate an RT alert.
 
 \subsection{Blockchain and Cloud Integration}
 
- A permissioned blockchain approach has been taken to ensure the integrity as well as accessibility of the data. The data is stored in block form using the crypto hashes of the already processed summaries, alerts, and meta information associated with them rather than using the actual ECG data. Storing data in bulk form will be in an encrypted form using cloud repositories. All the data security guidelines are followed.
+ A permissioned blockchain approach~\cite{b10} has been taken to ensure the integrity as well as accessibility of the data. The data is stored in block form using the crypto hashes of the already processed summaries, alerts, and meta information associated with them rather than using the actual ECG data. Storing data in bulk form will be in an encrypted form using cloud repositories. All the data security guidelines are followed.
 
 \subsection{Performance Evaluation}
 
@@ -168,11 +168,11 @@ Random Forest & 91.2 & 89.8 & 92.6 \\
 
 \subsection{Latency and System-Level Evaluation}
 
-In the same way, system latency is the time interval for the arrival of ECG information collected using the wearable sensor and the issuance of an alert for AF by the fog node.
+In the same way, system latency is the time interval for the arrival of ECG information collected using the wearable sensor and the issuance of an alert for AF by the fog node. Fig.~\ref{fig:latency} shows latency by system stage.
 
 \subsubsection{Fog vs. Cloud Processing}
 
-Thus, there was a lag associated with inference through fog; however, this lag was way lower when compared to when processing was being done by the cloud exclusively; hereby, response time in respect to real-time detection as presented in figure 1 below would be made easier.
+Thus, there was a lag associated with inference through fog; however, this lag was way lower when compared to when processing was being done by the cloud exclusively; hereby, response time in respect to real-time detection would be made easier.
 \begin{itemize}
 \item The average end-to-end latency has been guaranteed to be less than 500ms;
 \item Fog layer processing assists in the reduction of the costs of the networks as well as their dependencies.
@@ -185,7 +185,7 @@ Thus, there was a lag associated with inference through fog; however, this lag w
 
 \subsection{Blockchain-Based Data Integrity and Security}
 
-Evaluation of the blockchain layer: Incoming transactions overhead and confidence in the integrity of information. Here, hash values and some information are stored in contrast to ECG images being stored in an external block.
+Evaluation of the blockchain layer: Incoming transactions overhead and confidence in the integrity of information. Here, hash values and some information are stored in contrast to ECG images being stored in an external block. Fig.~\ref{fig:workflow} shows the blockchain workflow for logging AF events.
 
 The results demonstrate that blockchain integration introduced minimal additional latency while ensuring tamper-proof storage and traceable access logs.
 
@@ -208,11 +208,11 @@ This experimental evaluation also verifies the fact that it is indeed balancing 
 
 This paper explores the possibility of obtaining an accurate and timely atrial fibrillation signal detection service with real-time security guarantees via the integration of IoT-based wearable sensing technology, fog layer intelligence, and blockchain-based data management systems in the context of telecardiology service applications. The experimental validation has confirmed the key hypothesis of the conventional limitations of the wireless sensor networks based on conventional cloud-based systems.
 
-Moreover, the achieved detection performance for the subject matter at hand, i.e., achieving an accuracy greater than 93\%, is comparable to some extent to various levels of performance achieved across different deep learning-based ECG data analysis schemes reported in the literature so far for a variety of settings considering different aspects involving convolutional neural network-based schemes and MobileNet-based schemes for achieving accurate results, keeping in mind the fact that different levels of performance have been traditionally achieved for offline and cloud settings, thereby justifying to a large extent the fact that the scheme for the subject matter at hand is consistent and aligns well in terms of achieving precise performance at the fog layer without compromising the interests at large.
+Moreover, the achieved detection performance for the subject matter at hand, i.e., achieving an accuracy greater than 93\%, is comparable to some extent to various levels of performance achieved across different deep learning-based ECG data analysis schemes reported in the literature so far for a variety of settings considering different aspects involving convolutional neural network-based schemes and MobileNet-based schemes~\cite{b19} for achieving accurate results, keeping in mind the fact that different levels of performance have been traditionally achieved for offline and cloud settings, thereby justifying to a large extent the fact that the scheme for the subject matter at hand is consistent and aligns well in terms of achieving precise performance at the fog layer without compromising the interests at large.
 
-Latency analysis further emphasizes the merits of the proposed architecture. Overall, end-to-end response times below 500 ms represent an important enhancement compared to cloud-dependent strategies that in previous works were reported as inhibiting real-time usability due to network delays and bandwidth limitations. Reduced latency is especially important for AF screening and alerting, given that timely clinical notification can enable early intervention and help avoid complications such as stroke or heart failure. These findings are consistent with prior research into fog computing, focusing on proximity-based analytics as a main enabler of responsive remote monitoring systems.
+Latency analysis further emphasizes the merits of the proposed architecture. Overall, end-to-end response times below 500 ms represent an important enhancement compared to cloud-dependent strategies that in previous works were reported as inhibiting real-time usability due to network delays and bandwidth limitations~\cite{b13}. Reduced latency is especially important for AF screening and alerting, given that timely clinical notification can enable early intervention and help avoid complications such as stroke or heart failure. These findings are consistent with prior research into fog computing, focusing on proximity-based analytics as a main enabler of responsive remote monitoring systems.
 
-From the point of view of data security and privacy, blockchain integration resolves the main issue commonly associated with IoT-enabled healthcare research. Although many works have proposed blockchain for managing medical data, how to practically include it within continuous monitoring systems is still debated, given the footprint and scalability issues. The outcomes of this work suggest that a hybrid on-chain/off-chain design-where only cryptographic hashes and metadata are stored on a permissioned blockchain-can provide tamper resistance and auditability with minimal impact on system performance. This method reinforces the notion that, with adequate integration with fog/cloud computing, blockchain technology holds promise in fostering enhanced trust and regulatory conformance.
+From the point of view of data security and privacy, blockchain integration resolves the main issue commonly associated with IoT-enabled healthcare research. Although many works have proposed blockchain for managing medical data~\cite{b8,b9}, how to practically include it within continuous monitoring systems is still debated, given the footprint and scalability issues. The outcomes of this work suggest that a hybrid on-chain/off-chain design-where only cryptographic hashes and metadata are stored on a permissioned blockchain-can provide tamper resistance and auditability with minimal impact on system performance. Fig.~\ref{fig:access} shows how authorized clinicians access ECG records. This method reinforces the notion that, with adequate integration with fog/cloud computing, blockchain technology holds promise in fostering enhanced trust and regulatory conformance.
 
 Although these results are positive, there are a few limitations to consider. Firstly, this evaluation has relied on pre-existing ECG datasets and system simulations. These might not accurately portray different kinds of noise, movement-related artifacts, and patient-related long-term variability in a healthcare environment.
 
@@ -220,7 +220,7 @@ Furthermore, even though there are positive results in terms of latency and accu
 
 Also, future research directions may include pilot study research in the real world, analysis of energy consumption for wearable devices and fog devices, optimization of adaptive modeling for long-term monitoring, and investigation of federated/privacy-preserving-learning methods for improved scalability while maintaining data secrecy.
 
-Ultimately, the findings show that the proposed IoT–Fog–Blockchain framework is a noteworthy effort toward realizable, secure, and responsive AF monitoring in next generation telemedicine systems.
+Ultimately, the findings show that the proposed IoT–Fog–Blockchain framework (Fig.~\ref{fig:framework}) is a noteworthy effort toward realizable, secure, and responsive AF monitoring in next generation telemedicine systems.
 
 \begin{figure}[!t]
 \centering
@@ -247,9 +247,9 @@ It has also been validated that experimental evaluation results confirmed AFs' d
 
 Relevant technical information related to signal preprocessing methods used for the reproducibility of the results presented in this paper for the deployment of the proposed IoT-Fog-Blockchain-based detection approach for AF also exists in this appendix.
 
-Reduction operations on noisy raw single lead signals using wearable devices as well as public data banks are used for performing the fog layer in the proposed architecture. A high-pass filter with a cut-off frequency of 0.5Hz is applied to the noisy raw signal, and noise in the raw signal due to the effect of wander is minimized. Furthermore, removal of high-frequency noise as well as removal of impedance due to the power signal in the raw signal is achieved by applying a low-pass filter with a cut-off frequency of 40Hz to the noisy raw signal. After the above steps of filtering, R-peak detection was carried out for each signal by a specially optimized algorithm based on the Pan-Tompkins algorithm for execution on the fog computing platform. 
+Reduction operations on noisy raw single lead signals using wearable devices as well as public data banks are used for performing the fog layer in the proposed architecture. A high-pass filter with a cut-off frequency of 0.5Hz is applied to the noisy raw signal, and noise in the raw signal due to the effect of wander is minimized. Furthermore, removal of high-frequency noise as well as removal of impedance due to the power signal in the raw signal is achieved by applying a low-pass filter with a cut-off frequency of 40Hz to the noisy raw signal. After the above steps of filtering, R-peak detection was carried out for each signal by a specially optimized algorithm based on the Pan-Tompkins algorithm~\cite{b16} for execution on the fog computing platform. 
 
-Segmentation was carried out based on the R-peaks as a function to classify and segment the ECG signals into relevant cycles and windows for machine learning processing and execution on the platform for features such as RR interval statistics, mean RR interval, standard deviation and variability, and indicators based on the irregularity of the rhythm and AF itself.
+Segmentation was carried out based on the R-peaks as a function to classify and segment the ECG signals into relevant cycles and windows for machine learning processing and execution on the platform for features such as RR interval statistics, mean RR interval, standard deviation and variability, and indicators based on the irregularity of the rhythm and AF itself~\cite{b17}.
 
 Regarding Convolutional Neural Network classification, preprocessed ECG samples were fed in as it does this by automatically learning morphological patterns and temporal features related to the diagnosis of AF.
 Preprocessing and feature extraction at all local levels have been performed at the fog level.
@@ -296,29 +296,43 @@ The authors would like to thank the developers and maintainers of publicly avail
 
 \bibitem{b1} S. S. Chugh, R. Havmoeller, K. Narayanan, D. Singh, M. Rienstra, E. J. Benjamin, R. F. Gillum, Y.-H. Kim, J. H. McAnulty, Z.-J. Zheng, \textit{et al.}, ``Worldwide epidemiology of atrial fibrillation: A global burden of disease 2010 study,'' \textit{Circulation}, vol. 129, pp. 837--847, 2014.
 
-\bibitem{b2} C. T. January, L. S. Wann, H. Calkins, L. Y. Chen, J. E. Cigarroa, J. C. Cleveland, P. T. Ellinor, M. D. Ezekowitz, M. E. Field, K. L. Furie, \textit{et al.}, ``2019 AHA/ACC/HRS focused update of the 2014 guideline for the management of patients with atrial fibrillation,'' \textit{Circulation}, vol. 140, pp. e125--e151, 2019.
+\bibitem{b2} J. A. Joglar \textit{et al.}, ``2023 ACC/AHA/ACCP/HRS guideline for the diagnosis and management of atrial fibrillation: A report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines,'' \textit{Journal of the American College of Cardiology}, vol. 83, no. 1, pp. 109--279, 2024, doi: 10.1016/j.jacc.2023.08.017.
 
-\bibitem{b3} F. Rincón, A. Costa, P. Novais, and A. Fernández-Caballero, ``An IoT and fog computing-based monitoring system for cardiovascular patients with automatic ECG classification using deep neural networks,'' \textit{Sensors}, vol. 20, p. 7350, 2020.
+\bibitem{b18} M. V. Perez \textit{et al.}, ``Large-scale assessment of a smartwatch to identify atrial fibrillation,'' \textit{New England Journal of Medicine}, vol. 381, no. 20, pp. 1909--1917, 2019, doi: 10.1056/NEJMoa1901183.
 
-\bibitem{b4} A. L. Goldberger, L. A. N. Amaral, L. Glass, J. M. Hausdorff, P. C. Ivanov, R. G. Mark, J. E. Mietus, G. B. Moody, C.-K. Peng, and H. E. Stanley, ``PhysioBank, PhysioToolkit, and PhysioNet: Components of a new research resource for complex physiologic signals,'' \textit{Circulation}, vol. 101, pp. e215--e220, 2000.
+\bibitem{b11} D. J. Gladstone \textit{et al.}, ``Screening for atrial fibrillation in the older population: A randomized clinical trial,'' \textit{JAMA Cardiology}, vol. 6, no. 5, pp. 558--567, 2021, doi: 10.1001/jamacardio.2021.0038.
 
-\bibitem{b5} A. Al-Fuqaha, M. Guizani, M. Mohammadi, M. Aledhari, and M. Ayyash, ``Internet of Things: A survey on enabling technologies, protocols, and applications,'' \textit{IEEE Communications Surveys \& Tutorials}, vol. 17, pp. 2347--2376, 2015.
-
-\bibitem{b6} F. Bonomi, R. Milito, P. Natarajan, and J. Zhu, ``Fog computing: A platform for Internet of Things and analytics,'' in \textit{Big Data and Internet of Things: A Roadmap for Smart Environments}, R. Buyya and A. V. Dastjerdi, Eds. Cham, Switzerland: Springer, 2014, pp. 169--186.
+\bibitem{b12} S. R. Steinhubl \textit{et al.}, ``Effect of a home-based wearable continuous ECG monitoring patch on detection of undiagnosed atrial fibrillation: The mSToPS randomized clinical trial,'' \textit{JAMA}, vol. 320, no. 2, pp. 146--155, 2018, doi: 10.1001/jama.2018.8102.
 
 \bibitem{b7} S. M. R. Islam, D. Kwak, M. H. Kabir, M. Hossain, and K.-S. Kwak, ``The Internet of Things for health care: A comprehensive survey,'' \textit{IEEE Access}, vol. 3, pp. 678--708, 2015.
 
-\bibitem{b8} P. Zhang, J. White, D. C. Schmidt, G. Lenz, and S. T. Rosenbloom, ``FHIRChain: Applying blockchain to securely and scalably share clinical data,'' \textit{Computer Science Review}, vol. 16, pp. 267--278, 2018.
+\bibitem{b6} F. Bonomi, R. Milito, P. Natarajan, and J. Zhu, ``Fog computing: A platform for Internet of Things and analytics,'' in \textit{Big Data and Internet of Things: A Roadmap for Smart Environments}, R. Buyya and A. V. Dastjerdi, Eds. Cham, Switzerland: Springer, 2014, pp. 169--186.
 
-\bibitem{b9} V. Hassija, V. Chamola, V. Gupta, S. Jain, and M. Guizani, ``A survey on supply chain security: Application areas, security threats, and solution architectures,'' \textit{IEEE Internet of Things Journal}, vol. 8, pp. 6222--6246, 2021.
+\bibitem{b13} W. Shi, J. Cao, Q. Zhang, Y. Li, and L. Xu, ``Edge computing: Vision and challenges,'' \textit{IEEE Internet of Things Journal}, vol. 3, no. 5, pp. 637--646, 2016, doi: 10.1109/JIOT.2016.2579198.
 
-\bibitem{b10} Y. Farhaoui, Ed., \textit{Artificial intelligence, big data, IoT and blockchain in healthcare: From concepts to applications}. Cham, Switzerland: Springer, 2024.
+\bibitem{b3} A. Y. Hannun \textit{et al.}, ``Cardiologist-level arrhythmia detection and classification in ambulatory electrocardiograms using a deep neural network,'' \textit{Nature Medicine}, vol. 25, no. 1, pp. 65--69, 2019, doi: 10.1038/s41591-018-0268-3.
+
+\bibitem{b14} G. D. Clifford \textit{et al.}, ``AF classification from a short single lead ECG recording: The PhysioNet/Computing in Cardiology Challenge 2017,'' in \textit{Proc. Computing in Cardiology (CinC)}, vol. 44, 2017, pp. 1--4, doi: 10.22489/CinC.2017.065-469.
+
+\bibitem{b8} P. Zhang, J. White, D. C. Schmidt, G. Lenz, and S. T. Rosenbloom, ``FHIRChain: Applying blockchain to securely and scalably share clinical data,'' \textit{Computational and Structural Biotechnology Journal}, vol. 16, pp. 267--278, 2018, doi: 10.1016/j.csbj.2018.07.004.
+
+\bibitem{b9} A. Azaria, A. Ekblaw, T. Vieira, and A. Lippman, ``MedRec: Using blockchain for medical data access and permission management,'' in \textit{Proc. 2nd Int. Conf. Open and Big Data (OBD)}, 2016, pp. 25--30, doi: 10.1109/OBD.2016.11.
+
+\bibitem{b5} A. Al-Fuqaha, M. Guizani, M. Mohammadi, M. Aledhari, and M. Ayyash, ``Internet of Things: A survey on enabling technologies, protocols, and applications,'' \textit{IEEE Communications Surveys \& Tutorials}, vol. 17, pp. 2347--2376, 2015.
+
+\bibitem{b4} A. L. Goldberger, L. A. N. Amaral, L. Glass, J. M. Hausdorff, P. C. Ivanov, R. G. Mark, J. E. Mietus, G. B. Moody, C.-K. Peng, and H. E. Stanley, ``PhysioBank, PhysioToolkit, and PhysioNet: Components of a new research resource for complex physiologic signals,'' \textit{Circulation}, vol. 101, pp. e215--e220, 2000.
+
+\bibitem{b15} L. Breiman, ``Random forests,'' \textit{Machine Learning}, vol. 45, no. 1, pp. 5--32, 2001, doi: 10.1023/A:1010933404324.
+
+\bibitem{b10} E. Androulaki \textit{et al.}, ``Hyperledger Fabric: A distributed operating system for permissioned blockchains,'' in \textit{Proc. 13th EuroSys Conf.}, 2018, Art. no. 30, doi: 10.1145/3190508.3190538.
+
+\bibitem{b19} A. G. Howard \textit{et al.}, ``MobileNets: Efficient convolutional neural networks for mobile vision applications,'' arXiv:1704.04861, 2017, doi: 10.48550/arXiv.1704.04861.
+
+\bibitem{b16} J. Pan and W. J. Tompkins, ``A real-time QRS detection algorithm,'' \textit{IEEE Transactions on Biomedical Engineering}, vol. BME-32, no. 3, pp. 230--236, 1985, doi: 10.1109/TBME.1985.325532.
+
+\bibitem{b17} K. Tateno and L. Glass, ``Automatic detection of atrial fibrillation using the coefficient of variation and density histograms of RR and $\Delta$RR intervals,'' \textit{Medical \& Biological Engineering \& Computing}, vol. 39, no. 6, pp. 664--671, 2001, doi: 10.1007/BF02345439.
 
 \end{thebibliography}
-
-
-
-
 
 
 \end{document}
