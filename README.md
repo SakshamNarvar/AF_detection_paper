@@ -5,6 +5,10 @@ Currently submitted to the IEEE conference ICCISCS-2026, paper presentation pend
 ## Overview
 The proposed architecture combines wearable IoT sensors, fog-based signal processing and machine-learning inference, and cloud storage with a permissioned blockchain for integrity and access logging. The manuscript discusses CNN and random-forest approaches and reports detection accuracy above 93% and end-to-end latency below 500 ms.
 These figures are claims reported in the manuscript; this repository does not include implementation code, trained models, ECG datasets, or scripts to reproduce the results.
+## Architecture
+
+![System architecture diagram](architecture.png)
+
 ## Repository contents
 | File | Description |
 | --- | --- |
